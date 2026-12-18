@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 practice records pass and output CSV is saved.,All 24 records passed validation.,PASS,"Saved working-output.csv with 24 rows (11 local, 13 preview, 164 GB total)."
+T02,Missing or empty input,Script stops and reports empty input instead of filling defaults.,No records found (empty input).,PASS,Passed an empty list [] and got the expected error message.
+T03,Constraint violation,Rejects 'production' environment and negative storage.,Row 0 uses a disallowed environment: production,PASS,Tested a sample record with environment='production' and storage_gb=-5; caught and rejected.
